@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+    <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>Objetivos y Hoja de Ruta - Noel.design</title>
@@ -97,7 +98,7 @@
             <div class="max-w-4xl mx-auto space-y-8 z-10">
                 <span class="inline-block py-1 px-3 rounded-full bg-primary/10 text-primary text-xs font-semibold tracking-wider uppercase mb-4 border border-primary/20">Mi Desarrollo 2024-2028</span>
                 <h1 class="text-6xl md:text-8xl font-black tracking-tighter leading-[1.1] bg-clip-text text-transparent bg-gradient-to-br from-slate-900 via-slate-700 to-slate-900 dark:from-white dark:via-slate-200 dark:to-slate-400">
-                    Iniciando mi <br/><span class="text-primary">Camino.</span>
+                    Iniciando mi <br/><span class="text-primary">Camino</span>
                 </h1>
                 <p class="text-xl md:text-2xl text-slate-600 dark:text-slate-300 max-w-2xl mx-auto font-light leading-relaxed">
                     Estoy construyendo los cimientos de mi carrera. Aprender, practicar y transformar código en soluciones reales es mi prioridad actual.
@@ -209,7 +210,7 @@
                 <div class="inline-flex items-center justify-center p-3 bg-white dark:bg-slate-800 rounded-full shadow-lg mb-8">
                     <span class="material-icons text-primary animate-spin-slow">stars</span>
                 </div>
-                <h2 class="text-4xl md:text-5xl font-bold mb-6 text-slate-900 dark:text-white">Preparándome para lo que viene.</h2>
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 text-slate-900 dark:text-white">Preparándome para lo que viene</h2>
                 <p class="text-slate-600 dark:text-slate-400 mb-10 max-w-xl mx-auto">
                     Con muchas ganas de aprender, mejorar cada día y aportar valor en futuros proyectos.
                 </p>

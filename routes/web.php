@@ -4,7 +4,7 @@ use Illuminate\Support\Facades\Route;
 
 // Ruta principal (Home)
 Route::get('/', function () {
-    return view('welcome');
+    return redirect('/perfil');
 });
 
 // Ruta para el Perfil

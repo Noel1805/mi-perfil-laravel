@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+    <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>Pasatiempos y Pasiones - Noel.design</title>
@@ -84,7 +85,7 @@
         <header class="mb-16 md:mb-24 animate-fade-in-up">
             <span class="text-primary font-semibold tracking-wider text-sm uppercase mb-3 block">Más allá de la pantalla</span>
             <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-6 text-slate-900 dark:text-white">
-                Pasiones <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">Curadas.</span>
+                Pasiones <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">Curadas</span>
             </h1>
             <p class="text-xl text-slate-500 dark:text-slate-400 max-w-2xl leading-relaxed">
                 La vida no es solo código. Aquí hay un vistazo a los mundos que exploro cuando me alejo del teclado. Una colección de momentos, artesanías y aventuras.
@@ -199,11 +200,7 @@
                             Me gusta estar al tanto de los avances mundiales e innovaciones digitales.
                         </p>
                     </div>
-                    <div class="hidden md:block">
-                        <span class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 group-hover:bg-primary group-hover:text-white transition-colors">
-                            <span class="material-icons text-sm">arrow_forward</span>
-                        </span>
-                    </div>
+                    
                 </div>
             </div>
 

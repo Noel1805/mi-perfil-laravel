@@ -1,0 +1,75 @@
+/* =====================================================
+   PORTFOLIO NOEL - METAS Y OBJETIVOS
+   Estilos personalizados para la página de metas
+   ===================================================== */
+
+/* Importar fuentes de Google */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+/* =====================================================
+   CONFIGURACIÓN BASE
+   ===================================================== */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: rgba(156, 163, 175, 0.5);
+    border-radius: 20px;
+}
+
+/* =====================================================
+   EFECTOS GLASS MORPHISM
+   ===================================================== */
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.dark .glass-card {
+    background: rgba(16, 25, 34, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* =====================================================
+   LÍNEA DE TIEMPO
+   ===================================================== */
+
+.timeline-line {
+    background: linear-gradient(to bottom, transparent, #2b8cee 20%, #2b8cee 80%, transparent);
+}
+
+/* =====================================================
+   ANIMACIONES
+   ===================================================== */
+
+.animate-spin-slow {
+    animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+    from { 
+        transform: rotate(0deg); 
+    }
+    to { 
+        transform: rotate(360deg); 
+    }
+}
+
+/* =====================================================
+   ESTILOS ADICIONALES
+   ===================================================== */
+
+body {
+    font-family: 'Inter', sans-serif;
+}

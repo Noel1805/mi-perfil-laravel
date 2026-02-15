@@ -1,0 +1,68 @@
+/* =====================================================
+   PORTFOLIO NOEL - ESTILOS PERSONALIZADOS
+   Este archivo complementa Tailwind CSS
+   ===================================================== */
+
+/* Importar fuentes de Google */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+/* =====================================================
+   CONFIGURACIÓN BASE
+   ===================================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Backdrop blur para navegación */
+.backdrop-blur-md {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+/* Gradient de texto */
+.text-gradient {
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* =====================================================
+   ANIMACIONES
+   ===================================================== */
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.delay-100 { 
+    animation-delay: 0.1s; 
+}
+
+.delay-200 { 
+    animation-delay: 0.2s; 
+}
+
+.delay-300 { 
+    animation-delay: 0.3s; 
+}
+
+/* =====================================================
+   ESTILOS ADICIONALES (NO REMOVER)
+   ===================================================== */
+
+/* Estos estilos aseguran que el diseño se mantenga intacto */
+body {
+    font-family: 'Inter', sans-serif;
+}

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+    <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>Información Personal (Español)</title>
@@ -84,8 +85,8 @@
             <div class="lg:col-span-7 flex flex-col justify-center text-center lg:text-left order-2 lg:order-1">
                 <span class="animate-fade-in-up text-primary font-semibold tracking-wider uppercase text-xs mb-4 block">Estudiante de Ing. Sistemas </span>
                 <h1 class="animate-fade-in-up delay-100 text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-slate-900 dark:text-white mb-6 leading-[0.95]">
-                    Hola, soy Noel. <br/>
-                    <span class="bg-gradient-to-r from-slate-400 to-slate-800 dark:from-slate-500 dark:to-slate-200 text-gradient">Creo el futuro.</span>
+                    Hola, soy Noel <br/>
+                    <span class="bg-gradient-to-r from-slate-400 to-slate-800 dark:from-slate-500 dark:to-slate-200 text-gradient">Creo el futuro</span>
                 </h1>
                 <p class="animate-fade-in-up delay-200 text-lg md:text-xl text-slate-600 dark:text-slate-400 max-w-2xl mx-auto lg:mx-0 font-light leading-relaxed mb-10">
                     Estudiante de Ingeniería de Sistemas apasionado por construir soluciones integrales. Me enfoco en el aprendizaje constante de nuevas tecnologías para diseñar sistemas donde la lógica y la eficiencia crean experiencias que impactan.
@@ -131,7 +132,7 @@
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
             <span class="text-primary font-semibold tracking-wider uppercase text-xs">Biografía</span>
-            <h2 class="mt-4 text-3xl md:text-4xl font-bold text-slate-900 dark:text-white tracking-tight">La persona detrás de los píxeles.</h2>
+            <h2 class="mt-4 text-3xl md:text-4xl font-bold text-slate-900 dark:text-white tracking-tight">La persona detrás de los píxeles</h2>
         </div>
         
         <div class="prose prose-lg prose-slate dark:prose-invert mx-auto">
